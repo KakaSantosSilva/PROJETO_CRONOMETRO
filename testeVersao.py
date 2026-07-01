@@ -7,9 +7,9 @@ from obsws_python import ReqClient
 # ---------------- OBS ----------------
 
 client = ReqClient(
-    host="localhost",
-    port=4455,
-    password="RML_OBS2026"
+    host="xxxxxx",
+    port=xxxxx,
+    password="xxxxxxxxx"
 )
 
 SCENE_CRONOMETRO = "CRONOMETRO"
